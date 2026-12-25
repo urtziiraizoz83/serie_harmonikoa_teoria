@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harmonikoen seriea</title>
+<meta name="claude:search" content="Página de teoría sobre la serie de armónicos en euskera y castellano. Explica las propiedades del sonido, compara un espectrograma con el pentagrama en clave de fa y de sol, deja elegir una fundamental grave y ajustar la amplitud de sus doce primeros parciales para oír cómo cambia el timbre, y muestra la tríada mayor y la séptima de dominante dentro de la serie. Aspecto moderno en verde azulado.">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="stylesheet" href="css/estiloa.css?v=2">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="bar"><h1 data-t="title"></h1>
+    <div class="lang" role="group" aria-label="Hizkuntza / Idioma"><button type="button" data-lang="eu">Euskara</button><button type="button" data-lang="es">Castellano</button></div></div>
+  <p class="intro" data-t="intro"></p></div></header>
+<main class="wrap">
+  <section>
+    <h2 data-t="propTitle"></h2>
+    <dl class="props" id="props"></dl>
+    <div class="two"><p data-t="pitch1"></p><p data-t="pitch2"></p></div>
+  </section>
+
+  <section class="lab">
+    <h2 data-t="labTitle"></h2>
+    <p class="lead" data-t="labText"></p>
+    <fieldset><legend data-t="root"></legend><div class="roots" id="roots"></div></fieldset>
+    <div class="views">
+      <figure><figcaption><b data-t="physTitle"></b> <span data-t="physCap"></span></figcaption><div id="spec"></div></figure>
+      <figure><figcaption><b data-t="musTitle"></b> <span data-t="musCap"></span></figcaption><div id="staff"></div></figure>
+    </div>
+    <p class="legend" id="legend"></p>
+    <div class="acts"><button type="button" class="btn main" id="play"></button><button type="button" class="btn" id="walk" data-t="walk"></button><span class="hint" data-t="clickHint"></span></div>
+
+    <h3 data-t="timbreTitle"></h3>
+    <p class="lead" data-t="timbreText"></p>
+    <div class="presets" id="presets" role="group"></div>
+    <div class="faders" id="faders"></div>
+    <p class="hint" data-t="presetHint"></p>
+  </section>
+
+  <section>
+    <h2 data-t="harmTitle"></h2>
+    <div class="cards" id="cards"></div>
+    <p class="note" data-t="note"></p>
+  </section>
+</main>
+<script src="js/glifoak.js?v=1"></script>
+<script src="js/harmonikoak.js?v=2"></script>
+</body>
+</html>
